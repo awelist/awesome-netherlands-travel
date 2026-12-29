@@ -1,33 +1,30 @@
-# Awesome Netherlands Travel [![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel)
+# Awesome Netherlands Travel
 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Travel](https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg)](https://github.com/awelist/awesome-travel) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Official & Planning](#official-planning)
+- [Transportation & Railways](#transportation-railways)
+- [Destinations & Regions](#destinations-regions)
+  - [Amsterdam & North Holland](#amsterdam-north-holland)
+  - [Rotterdam, The Hague & South Holland](#rotterdam-the-hague-south-holland)
+  - [Utrecht & Central Region](#utrecht-central-region)
+  - [Delft, Leiden & Historic Towns](#delft-leiden-historic-towns)
+- [Cycling & Waterways](#cycling-waterways)
+- [Digital Nomad & Remote Work](#digital-nomad-remote-work)
+- [Safety & Emergency Services](#safety-emergency-services)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for traveling in the Netherlands, covering official tourism boards, train networks, cycling routes, regional guides, and remote work resources.
 
 The Netherlands is a densely networked European destination celebrated for its innovative water management, historic canal cities, extensive cycling infrastructure, and master artists. This list is intended for cultural travelers, urban explorers, cycling enthusiasts, and long-term remote professionals.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
-
-## Contents
-
-- [Official & Planning](#official--planning)
-- [Transportation & Railways](#transportation--railways)
-- [Destinations & Regions](#destinations--regions)
-  - [Amsterdam & North Holland](#amsterdam--north-holland)
-  - [Rotterdam, The Hague & South Holland](#rotterdam-the-hague--south-holland)
-  - [Utrecht & Central Region](#utrecht--central-region)
-  - [Delft, Leiden & Historic Towns](#delft-leiden--historic-towns)
-- [Cycling & Waterways](#cycling--waterways)
-- [Digital Nomad & Remote Work](#digital-nomad--remote-work)
-- [Safety & Emergency Services](#safety--emergency-services)
-- [Related Awesome Lists](#related-awesome-lists)
-- [Contribute](#contribute)
-- [License](#license)
 
 ## Official & Planning
 
@@ -118,7 +115,7 @@ Practical advice on emergency contacts, medical assistance, and local safety rul
 - [awesome-morocco-travel](https://github.com/awelist/awesome-morocco-travel)
 - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
 - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
-  
+
 ## Contribute
 
 Contributions are welcome. Please ensure your submission fully follows the requirements outlined in [`CONTRIBUTING.md`](CONTRIBUTING.md), including formatting, scope alignment, and category placement.

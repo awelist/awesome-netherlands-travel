@@ -12,60 +12,60 @@ toc = auto
   section "Official & Planning" {
     | Essential official government entry portals, tourist boards, Schengen visa info, and weather services.
     |
-    | - [Netherlands.ai / Holland.com (Official Tourism Portal)](https://www.holland.com/global/tourism) - Official national tourist board portal featuring destination highlights, cycling routes, and cultural event calendars.
-    | - [Government of the Netherlands - Visas & Entry](https://www.government.nl/topics/immigration) - Official consular portal for checking Schengen visa rules, passport requirements, and short-stay regulations.
-    | - [KNMI Weather (Royal Netherlands Meteorological Institute)](https://www.knmi.nl/nederland-nu/weer/waarschuwingen) - Official national weather service providing forecasts, severe wind warnings, and climate radar.
+    | - [Netherlands.ai / Holland.com (Official Tourism Portal)](https://www.holland.com/global/tourism) — Official national tourist board portal featuring destination highlights, cycling routes, and cultural event calendars.
+    | - [Government of the Netherlands - Visas & Entry](https://www.government.nl/topics/immigration) — Official consular portal for checking Schengen visa rules, passport requirements, and short-stay regulations.
+    | - [KNMI Weather (Royal Netherlands Meteorological Institute)](https://www.knmi.nl/nederland-nu/weer/waarschuwingen) — Official national weather service providing forecasts, severe wind warnings, and climate radar.
   }
 
   section "Transportation & Railways" {
     | Navigating national rail networks, intercity trains, OV-chipkaart systems, and aviation.
     |
-    | - [NS (Nederlandse Spoorwegen)](https://www.ns.nl/en) - Official national railway operator managing intercity and sprinter train connections across the Netherlands.
-    | - [9292 Multimodal Travel Planner](https://9292.nl/en) - Comprehensive national public transport planner covering all trains, trams, buses, and ferries across Dutch municipalities.
-    | - [GVB Amsterdam Transit](https://gvb.nl/en) - Official public transport operator for Amsterdam's metro, tram, bus, and ferry networks.
-    | - [Schiphol Airport (AMS)](https://www.schiphol.nl/en/) - Major international aviation hub offering direct 15-minute train connections to Amsterdam Central Station.
+    | - [NS (Nederlandse Spoorwegen)](https://www.ns.nl/en) — Official national railway operator managing intercity and sprinter train connections across the Netherlands.
+    | - [9292 Multimodal Travel Planner](https://9292.nl/en) — Comprehensive national public transport planner covering all trains, trams, buses, and ferries across Dutch municipalities.
+    | - [GVB Amsterdam Transit](https://gvb.nl/en) — Official public transport operator for Amsterdam's metro, tram, bus, and ferry networks.
+    | - [Schiphol Airport (AMS)](https://www.schiphol.nl/en/) — Major international aviation hub offering direct 15-minute train connections to Amsterdam Central Station.
   }
 
   section "Destinations & Regions" {
     section "Amsterdam & North Holland" {
-      | - [I amsterdam (Official City Portal)](https://www.iamsterdam.com/en) - Official municipal visitor guide for exploring the canal ring, museum quarter, neighborhoods, and cultural attractions.
-      | - [Rijksmuseum Official Website](https://www.rijksmuseum.nl/en) - Official visitor and ticket booking portal for national masterpieces by Rembrandt, Vermeer, and Dutch masters.
-      | - [Anne Frank House Official Portal](https://www.annefrank.org/en/) - Official reservation site for visiting the historic annex and museum.
+      | - [I amsterdam (Official City Portal)](https://www.iamsterdam.com/en) — Official municipal visitor guide for exploring the canal ring, museum quarter, neighborhoods, and cultural attractions.
+      | - [Rijksmuseum Official Website](https://www.rijksmuseum.nl/en) — Official visitor and ticket booking portal for national masterpieces by Rembrandt, Vermeer, and Dutch masters.
+      | - [Anne Frank House Official Portal](https://www.annefrank.org/en/) — Official reservation site for visiting the historic annex and museum.
     }
 
     section "Rotterdam, The Hague & South Holland" {
-      | - [Rotterdam Tourist Information (Rotterdam.info)](https://en.rotterdam.info/) - Official visitor portal for modern architecture, Cube Houses, maritime port tours, and water taxis.
-      | - [Den Haag / The Hague Tourism](https://denhaag.com/en) - Official guide for the international city of peace and justice, Scheveningen beach, and Mauritshuis museum.
+      | - [Rotterdam Tourist Information (Rotterdam.info)](https://en.rotterdam.info/) — Official visitor portal for modern architecture, Cube Houses, maritime port tours, and water taxis.
+      | - [Den Haag / The Hague Tourism](https://denhaag.com/en) — Official guide for the international city of peace and justice, Scheveningen beach, and Mauritshuis museum.
     }
 
     section "Utrecht & Central Region" {
-      | - [Discover Utrecht](https://www.discover-utrecht.com/) - Official municipal portal for exploring the Dom Tower, medieval canal wharves, and university cafes.
+      | - [Discover Utrecht](https://www.discover-utrecht.com/) — Official municipal portal for exploring the Dom Tower, medieval canal wharves, and university cafes.
     }
 
     section "Delft, Leiden & Historic Towns" {
-      | - [Visit Delft](https://www.delft.com/en) - Official tourist portal for exploring historic canals, blue pottery workshops (Royal Delft), and Vermeer heritage.
+      | - [Visit Delft](https://www.delft.com/en) — Official tourist portal for exploring historic canals, blue pottery workshops (Royal Delft), and Vermeer heritage.
     }
   }
 
   section "Cycling & Waterways" {
     | Resources for exploring the Netherlands' extensive national bicycle network (Landelijke Fietsroutes) and water transport.
     |
-    | - [Holland Cycling Route Planner (Fietsersbond)](https://www.fietsersbond.nl/de-fietsersbond/english/) - Official national cycling route planner utilizing node networks (knooppunten).
-    | - [Waddenzee Ferries (Rederij Doeksen / Wagenborg)](https://www.doeksen.nl/en) - Essential ferry services connecting the mainland with the Wadden Sea islands (Texel, Vlieland, Terschelling).
+    | - [Holland Cycling Route Planner (Fietsersbond)](https://www.fietsersbond.nl/de-fietsersbond/english/) — Official national cycling route planner utilizing node networks (knooppunten).
+    | - [Waddenzee Ferries (Rederij Doeksen / Wagenborg)](https://www.doeksen.nl/en) — Essential ferry services connecting the mainland with the Wadden Sea islands (Texel, Vlieland, Terschelling).
   }
 
   section "Digital Nomad & Remote Work" {
     | Resources for long-term travelers and remote professionals taking advantage of Dutch startup and self-employed visa programs.
     |
-    | - [The Netherlands Point of Entry (RVO)](https://www.newtoholland.nl/) - Official government portal detailing startup visas, highly skilled migrant regulations, and self-employed freelance permits.
-    | - [Spaces Coworking Amsterdam](https://www.spacesworks.com/) - Popular network of flexible workspaces, design offices, and community networking hubs across Dutch cities.
+    | - [The Netherlands Point of Entry (RVO)](https://www.newtoholland.nl/) — Official government portal detailing startup visas, highly skilled migrant regulations, and self-employed freelance permits.
+    | - [Spaces Coworking Amsterdam](https://www.spacesworks.com/) — Popular network of flexible workspaces, design offices, and community networking hubs across Dutch cities.
   }
 
   section "Safety & Emergency Services" {
     | Practical advice on emergency contacts, medical assistance, and local safety rules.
     |
-    | - [112 Emergency Hotline](https://www.government.nl/) - Integrated national emergency dispatch number for police, fire brigade, and medical ambulance services.
-    | - [Police Non-Emergency Line (0900-8844)](https://www.politie.nl/) - Official contact line for reporting non-urgent police matters and inquiries.
+    | - [112 Emergency Hotline](https://www.government.nl/) — Integrated national emergency dispatch number for police, fire brigade, and medical ambulance services.
+    | - [Police Non-Emergency Line (0900-8844)](https://www.politie.nl/) — Official contact line for reporting non-urgent police matters and inquiries.
   }
 
   section "Related Awesome Lists" {
